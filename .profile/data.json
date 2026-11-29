@@ -1,5 +1,5 @@
 {
- "key": "ca20dc8399a91a4c5d279b115fdd07e836d1252bb752afb516ee71e0557a4dae",
+ "key": "cfc9ec63fedbf9e3bf2b9d83520f44d51f9b272cf5b99d5dadcbcc87fa390dd7",
  "assets": [
   "assets/hero.svg",
   "assets/about.svg",
@@ -29,7 +29,7 @@
  "languages": [
   [
    "Python",
-   2912884
+   2932974
   ],
   [
    "C#",
@@ -45,18 +45,55 @@
   ],
   [
    "HTML",
-   140883
+   190134
   ],
   [
    "JavaScript",
-   71322
+   71514
   ],
   [
-   "Lua",
-   41044
+   "CSS",
+   45466
   ]
  ],
  "days": [
+  [
+   {
+    "c": 35,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 23,
+    "day": 12,
+    "today": false
+   },
+   {
+    "c": 33,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 58,
+    "day": 14,
+    "today": false
+   }
+  ],
   [
    {
     "c": 0,
@@ -126,27 +163,14 @@
     "today": false
    },
    {
-    "c": 12,
+    "c": 13,
     "day": 28,
     "today": false
    }
-  ],
-  [
-   {
-    "c": 1,
-    "day": 29,
-    "today": true
-   },
-   null,
-   null,
-   null,
-   null,
-   null,
-   null
   ]
  ],
  "streak": {
-  "current": 4,
+  "current": 3,
   "longest": 7
  },
  "pins": [
