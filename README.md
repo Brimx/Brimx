@@ -1,53 +1,27 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/header-sala.svg">
-  <img src="./assets/profile/header-washi.svg" alt="Santiago Montenegro · Systems Engineering Student · Software Developer · Curious builder" width="100%">
-</picture>
+<div align="center">
 
-## About me
+<img src="assets/hero.svg" width="100%" alt="i am Brimx">
 
-I'm a Systems Engineering student focused on building software across **Python, C#, C++, and Java**, with experience working on **desktop applications, APIs, data integration, modular architecture, and UI/UX**. I enjoy designing systems with clear boundaries, reusable components, appropriate abstractions, and interfaces that feel as intentional as the code behind them.
+<img src="assets/social-l.svg" width="28.035%" alt=""><a href="https://github.com/Brimx"><img src="assets/social-1.svg" width="12.261%" alt="github"></a><a href="https://melomaniac-music.vercel.app"><img src="assets/social-2.svg" width="31.666%" alt="language"></a><img src="assets/social-r.svg" width="28.035%" alt="">
 
-I like understanding things beyond the surface. When I encounter something I don't know, I research the documentation, explore the available tools and limitations, test different approaches, and work out how it actually behaves before deciding how to use it. I care about **learning quickly, solving problems independently, and constantly improving the way I build software**.
+<img src="assets/about.svg" width="100%" alt="I am">
 
-## Selected projects
+<img src="assets/wave.svg" width="100%" alt="">
 
-<a href="https://github.com/Brimx/Melomaniac"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/melomaniac-card-sala.svg"><img src="./assets/profile/melomaniac-card-washi.svg" alt="Melomaniac. Transfer and rebuild playlists across YouTube Music, Apple Music, and Spotify. Built with Python and Flet." width="100%"></picture></a>
+<img src="assets/stack.svg" width="100%" alt="Tech stack">
 
-[Melomaniac website](https://melomaniac-music.vercel.app)
+<a href="https://github.com/Brimx/Melomaniac"><img src="assets/project-melomaniac.svg" width="100%" alt="Melomaniac"></a>
 
-<a href="https://github.com/Brimx/prgedisk"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/prgedisk-card-sala.svg"><img src="./assets/profile/prgedisk-card-washi.svg" alt="prgedisk. Find what is taking up space and clean caches and leftover files on Windows and Linux. PowerShell and Bash." width="49%"></picture></a>&nbsp;<a href="https://github.com/Brimx/SIGS"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/sigs-card-sala.svg"><img src="./assets/profile/sigs-card-washi.svg" alt="SIGS. Supermarket management with point of sale, shelf and warehouse inventory, and cash register operations. C# and Avalonia." width="49%"></picture></a>
+<a href="https://github.com/Brimx/Melomaniac"><img src="assets/melomaniac-playback.webp" width="100%" alt="Melomaniac screenshot"></a>
 
-## Stack
+<a href="https://github.com/Brimx/prgedisk"><img src="assets/project-prgedisk.svg" width="49%" alt="prgedisk"></a> <a href="https://github.com/Brimx/SIGS"><img src="assets/project-sigs.svg" width="49%" alt="SIGS"></a>
 
-<table align="center">
-  <tr>
-    <td align="center"><strong>Languages</strong></td>
-    <td align="center"><strong>Development</strong></td>
-    <td align="center"><strong>Environment</strong></td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
-      <img src="https://img.shields.io/badge/C%23-512BD4?style=flat&logo=csharp&logoColor=white" alt="C#">
-      <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white" alt="C++">
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java">
-    </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/Flet-000000?style=flat&logo=python&logoColor=white" alt="Flet">
-      <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub">
-    </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/Windows-0078D4?style=flat&logo=windows&logoColor=white" alt="Windows">
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux">
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/Brimx/Kairos"><img src="assets/project-kairos.svg" width="49%" alt="Kairos"></a> <a href="https://github.com/Brimx/Cae-Mod"><img src="assets/project-cae-mod.svg" width="49%" alt="Cae-Mod"></a>
 
-## Currently exploring
+<img src="assets/stats.svg" width="100%" alt="GitHub">
 
-**C#, software architecture, API integration, UI/UX, cross-platform development, and better development workflows.**
+<img src="assets/streak.svg" width="100%" alt="Streak">
 
-## GitHub activity
+<a href="https://github.com/Brimx/expressive-profile"><img src="assets/credit.svg" width="27%" alt="Made with Expressive Profile"></a>
 
-<a href="https://github.com/Brimx#contribution-activity"><img src="./assets/profile/github-stats.svg" alt="GitHub contributions, public repository stats, languages and streaks" width="100%"></a>
+</div>

@@ -1,0 +1,346 @@
+{
+ "key": "3628c5e95635cdb1cfd2abd7fc3cde13e848918163c18c19ace3226dfbc6a740",
+ "assets": [
+  "assets/hero.svg",
+  "assets/about.svg",
+  "assets/stack.svg",
+  "assets/stats.svg",
+  "assets/wave.svg",
+  "assets/streak.svg",
+  "assets/social-l.svg",
+  "assets/social-r.svg",
+  "assets/social-1.svg",
+  "assets/social-2.svg",
+  "assets/button-l.svg",
+  "assets/button-r.svg",
+  "assets/button-1.svg",
+  "assets/button-2.svg",
+  "assets/credit.svg",
+  "assets/project-melomaniac.svg",
+  "assets/project-prgedisk.svg",
+  "assets/project-sigs.svg",
+  "assets/project-kairos.svg",
+  "assets/project-cae-mod.svg"
+ ],
+ "stars": 1,
+ "contributions": 553,
+ "repos": 10,
+ "followers": 0,
+ "languages": [
+  [
+   "Python",
+   2932974
+  ],
+  [
+   "C#",
+   817980
+  ],
+  [
+   "Java",
+   326123
+  ],
+  [
+   "QML",
+   307449
+  ],
+  [
+   "HTML",
+   190134
+  ],
+  [
+   "JavaScript",
+   71514
+  ],
+  [
+   "CSS",
+   45466
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 35,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 23,
+    "day": 12,
+    "today": false
+   },
+   {
+    "c": 33,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 58,
+    "day": 14,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 15,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 26,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 23,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 1,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 10,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 29,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 28,
+    "today": false
+   }
+  ]
+ ],
+ "streak": {
+  "current": 3,
+  "longest": 7
+ },
+ "pins": [
+  {
+   "name": "Melomaniac",
+   "url": "https://github.com/Brimx/Melomaniac",
+   "text": "A transfer and manage program for playlists, with a variety of functions ( Apple Music, Youtube Music, Spotify )",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "music",
+    "transfer-music",
+    "manager",
+    "managing",
+    "music-library",
+    "playlist",
+    "playlist-management",
+    "playlist-manager",
+    "tools",
+    "python"
+   ]
+  },
+  {
+   "name": "Kairos",
+   "url": "https://github.com/Brimx/Kairos",
+   "text": "Sistema de gestion de citas medicas con JavaFX, y SQLite",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "prgedisk",
+   "url": "https://github.com/Brimx/prgedisk",
+   "text": "An efficient cleaner, deleting hide cache, orphan packages, and large size files for pc. Light, simple, and easy to use.",
+   "fork": false,
+   "stars": 0,
+   "language": "PowerShell",
+   "topics": [
+    "cleaner",
+    "cleaner-app",
+    "cleaner-script",
+    "cleaner-tool",
+    "free-space",
+    "free-space-on-hard-drive",
+    "lightweight",
+    "trash-classification"
+   ]
+  },
+  {
+   "name": "SIGS",
+   "url": "https://github.com/Brimx/SIGS",
+   "text": "Sistema integrado para gestion de supermercados. Con diversas funciones relacionadas al pago, almacenamiento, empleados, roles y demas.",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "Melomaniac",
+   "url": "https://github.com/Brimx/Melomaniac",
+   "text": "A transfer and manage program for playlists, with a variety of functions ( Apple Music, Youtube Music, Spotify )",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "music",
+    "transfer-music",
+    "manager",
+    "managing",
+    "music-library",
+    "playlist",
+    "playlist-management",
+    "playlist-manager",
+    "tools",
+    "python"
+   ]
+  },
+  {
+   "name": "expressive-profile",
+   "url": "https://github.com/Brimx/expressive-profile",
+   "text": "Material 3 Expressive profile README generator for GitHub with daily auto-updates",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "prgedisk",
+   "url": "https://github.com/Brimx/prgedisk",
+   "text": "An efficient cleaner, deleting hide cache, orphan packages, and large size files for pc. Light, simple, and easy to use.",
+   "fork": false,
+   "stars": 0,
+   "language": "PowerShell",
+   "topics": [
+    "cleaner",
+    "cleaner-app",
+    "cleaner-script",
+    "cleaner-tool",
+    "free-space",
+    "free-space-on-hard-drive",
+    "lightweight",
+    "trash-classification"
+   ]
+  },
+  {
+   "name": "SIGS",
+   "url": "https://github.com/Brimx/SIGS",
+   "text": "Sistema integrado para gestion de supermercados. Con diversas funciones relacionadas al pago, almacenamiento, empleados, roles y demas.",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "Brimx",
+   "url": "https://github.com/Brimx/Brimx",
+   "text": "Profile description",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Questly",
+   "url": "https://github.com/Brimx/Questly",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Cae-Mod",
+   "url": "https://github.com/Brimx/Cae-Mod",
+   "text": "A dots-file, for hyprland with quickshell, based in caelestia.",
+   "fork": false,
+   "stars": 0,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "Kairos",
+   "url": "https://github.com/Brimx/Kairos",
+   "text": "Sistema de gestion de citas medicas con JavaFX, y SQLite",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "laboratorio8",
+   "url": "https://github.com/Brimx/laboratorio8",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "mi-primer-repositorio1",
+   "url": "https://github.com/Brimx/mi-primer-repositorio1",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}
