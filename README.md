@@ -48,18 +48,6 @@ I like understanding things beyond the surface. When I encounter something I don
 
 **C#, software architecture, API integration, UI/UX, cross-platform development, and better development workflows.**
 
-<details>
-  <summary>GitHub statistics</summary>
+## GitHub activity
 
-<p align="center">
-  <img
-    src="https://github-stats-extended.vercel.app/api?username=Brimx&show_icons=true&hide_border=true&rank_icon=github"
-    height="180"
-  />
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Brimx&layout=compact&hide_border=true"
-    height="180"
-  />
-</p>
-
-</details>
+<a href="https://github.com/Brimx#contribution-activity"><img src="./assets/profile/github-stats.svg" alt="GitHub contributions, public repository stats, languages and streaks" width="100%"></a>

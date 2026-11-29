@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 270" role="img" aria-labelledby="title description">
+<title id="title">GitHub activity</title>
+<rect x=".5" y=".5" width="999" height="269" rx="6" fill="#080808" stroke="#3D4455"/>
+<path d="M1 51h998M1 52h998" stroke="#2A3040"/>
+<g font-family="ui-monospace, monospace">
+<text x="26" y="34" fill="#F2EDE4" font-size="19" font-weight="700">GITHUB ACTIVITY</text>
+<desc id="description">552 contributions in the last year, 1 star, 9 public repos. Current streak: 3 days. Longest: 7 days.</desc>
+<text x="26" y="84" fill="#9DA6B9" font-size="15" font-weight="400">CONTRIBUTIONS</text>
+<text x="26" y="126" fill="#F2EDE4" font-size="35" font-weight="700">552</text>
+<path d="M210 65v68" stroke="#2A3040"/>
+<text x="220" y="84" fill="#9DA6B9" font-size="15" font-weight="400">PUBLIC STARS</text>
+<text x="220" y="126" fill="#F2EDE4" font-size="35" font-weight="700">1</text>
+<path d="M404 65v68" stroke="#2A3040"/>
+<text x="414" y="84" fill="#9DA6B9" font-size="15" font-weight="400">PUBLIC REPOS</text>
+<text x="414" y="126" fill="#F2EDE4" font-size="35" font-weight="700">9</text>
+<path d="M598 65v68" stroke="#2A3040"/>
+<text x="608" y="84" fill="#9DA6B9" font-size="15" font-weight="400">CURRENT STREAK</text>
+<text x="608" y="126" fill="#F2EDE4" font-size="35" font-weight="700">3d</text>
+<path d="M792 65v68" stroke="#2A3040"/>
+<text x="802" y="84" fill="#9DA6B9" font-size="15" font-weight="400">LONGEST STREAK</text>
+<text x="802" y="126" fill="#F2EDE4" font-size="35" font-weight="700">7d</text>
+<path d="M26 148h948" stroke="#2A3040"/>
+<text x="26" y="179" fill="#9DA6B9" font-size="17" font-weight="400">LAST 28 DAYS</text>
+<text x="544" y="179" fill="#9DA6B9" font-size="17" font-weight="400">LANGUAGES IN PUBLIC REPOS</text>
+<rect x="26" y="194" width="13" height="25" rx="3" fill="#6BA3FF" stroke="#3D4455"/>
+<rect x="43" y="194" width="13" height="25" rx="3" fill="#161622" stroke="#3D4455"/>
+<rect x="60" y="194" width="13" height="25" rx="3" fill="#3676CE" stroke="#3D4455"/>
+<rect x="77" y="194" width="13" height="25" rx="3" fill="#2E5490" stroke="#3D4455"/>
+<rect x="94" y="194" width="13" height="25" rx="3" fill="#3676CE" stroke="#3D4455"/>
+<rect x="111" y="194" width="13" height="25" rx="3" fill="#3676CE" stroke="#3D4455"/>
+<rect x="128" y="194" width="13" height="25" rx="3" fill="#6BA3FF" stroke="#3D4455"/>
+<rect x="145" y="194" width="13" height="25" rx="3" fill="#161622" stroke="#3D4455"/>
+<rect x="162" y="194" width="13" height="25" rx="3" fill="#161622" stroke="#3D4455"/>
+<rect x="179" y="194" width="13" height="25" rx="3" fill="#161622" stroke="#3D4455"/>
+<rect x="196" y="194" width="13" height="25" rx="3" fill="#6BA3FF" stroke="#3D4455"/>
+<rect x="213" y="194" width="13" height="25" rx="3" fill="#6BA3FF" stroke="#3D4455"/>
+<rect x="230" y="194" width="13" height="25" rx="3" fill="#6BA3FF" stroke="#3D4455"/>
+<rect x="247" y="194" width="13" height="25" rx="3" fill="#161622" stroke="#3D4455"/>
+<rect x="264" y="194" width="13" height="25" rx="3" fill="#161622" stroke="#3D4455"/>
+<rect x="281" y="194" width="13" height="25" rx="3" fill="#6BA3FF" stroke="#3D4455"/>
+<rect x="298" y="194" width="13" height="25" rx="3" fill="#6BA3FF" stroke="#3D4455"/>
+<rect x="315" y="194" width="13" height="25" rx="3" fill="#233656" stroke="#3D4455"/>
+<rect x="332" y="194" width="13" height="25" rx="3" fill="#6BA3FF" stroke="#3D4455"/>
+<rect x="349" y="194" width="13" height="25" rx="3" fill="#233656" stroke="#3D4455"/>
+<rect x="366" y="194" width="13" height="25" rx="3" fill="#233656" stroke="#3D4455"/>
+<rect x="383" y="194" width="13" height="25" rx="3" fill="#2E5490" stroke="#3D4455"/>
+<rect x="400" y="194" width="13" height="25" rx="3" fill="#161622" stroke="#3D4455"/>
+<rect x="417" y="194" width="13" height="25" rx="3" fill="#161622" stroke="#3D4455"/>
+<rect x="434" y="194" width="13" height="25" rx="3" fill="#3676CE" stroke="#3D4455"/>
+<rect x="451" y="194" width="13" height="25" rx="3" fill="#6BA3FF" stroke="#3D4455"/>
+<rect x="468" y="194" width="13" height="25" rx="3" fill="#3676CE" stroke="#3D4455"/>
+<rect x="485" y="194" width="13" height="25" rx="3" fill="#161622" stroke="#3D4455"/>
+<text x="26" y="246" fill="#9DA6B9" font-size="14" font-weight="400">Older</text>
+<text x="446" y="246" fill="#9DA6B9" font-size="14" font-weight="400">Today</text>
+<text x="544" y="202" fill="#F2EDE4" font-size="17" font-weight="400">Python</text>
+<text x="875" y="202" fill="#6BA3FF" font-size="17" font-weight="400">58%</text>
+<text x="544" y="227" fill="#F2EDE4" font-size="17" font-weight="400">C#</text>
+<text x="875" y="227" fill="#6BA3FF" font-size="17" font-weight="400">16%</text>
+<text x="544" y="252" fill="#F2EDE4" font-size="17" font-weight="400">Java</text>
+<text x="875" y="252" fill="#6BA3FF" font-size="17" font-weight="400">7%</text>
+</g>
+</svg>
