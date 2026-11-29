@@ -22,7 +22,7 @@ A desktop application for transferring and rebuilding playlists across **YouTube
 
 Built with **Python and Flet**, combining APIs, matching, caching, resilience, architecture, and UI/UX.
 
-[Repository](https://github.com/Brimx/Melomaniac) · [Website](https://melomaniacc.vercel.app)
+[Repository](https://github.com/Brimx/Melomaniac) · [Website](https://melomaniac-music.vercel.app)
 
 [![Melomaniac playback screen with album art and synchronized lyrics](./assets/profile/melomaniac-playback.webp)](https://github.com/Brimx/Melomaniac)
 
