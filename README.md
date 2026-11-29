@@ -1,12 +1,40 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/header-sala.svg">
+  <img src="./assets/profile/header-washi.svg" alt="Santiago Montenegro · Systems Engineering Student · Software Developer · Curious builder" width="100%">
+</picture>
 
-# Hi, I'm Santiago 👋
-
-### Systems Engineering Student · Software Developer · Curious builder
+## About me
 
 I'm a Systems Engineering student focused on building software across **Python, C#, C++, and Java**, with experience working on **desktop applications, APIs, data integration, modular architecture, and UI/UX**. I enjoy designing systems with clear boundaries, reusable components, appropriate abstractions, and interfaces that feel as intentional as the code behind them.
 
 I like understanding things beyond the surface. When I encounter something I don't know, I research the documentation, explore the available tools and limitations, test different approaches, and work out how it actually behaves before deciding how to use it. I care about **learning quickly, solving problems independently, and constantly improving the way I build software**.
+
+## Selected projects
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/featured-sala.svg">
+  <img src="./assets/profile/featured-washi.svg" alt="Featured project · Desktop · Python / Flet" width="100%">
+</picture>
+
+### [Melomaniac](https://github.com/Brimx/Melomaniac)
+
+A desktop application for transferring and rebuilding playlists across **YouTube Music, Apple Music, and Spotify**.
+
+Built with **Python and Flet**, combining APIs, matching, caching, resilience, architecture, and UI/UX.
+
+[Repository](https://github.com/Brimx/Melomaniac) · [Website](https://melomaniacc.vercel.app)
+
+[![Melomaniac playback screen with album art and synchronized lyrics](./assets/profile/melomaniac-playback.webp)](https://github.com/Brimx/Melomaniac)
+
+### [prgedisk](https://github.com/Brimx/prgedisk)
+
+Disk cleanup utility for **Windows and Linux**. I built it to find what was taking up space and clean up caches and leftover files. Written in **PowerShell and Bash**.
+
+### [SIGS](https://github.com/Brimx/SIGS)
+
+Supermarket management system built with **C# and Avalonia**, covering point of sale, shelf and warehouse inventory, and cash register operations.
+
+## Stack
 
 <table align="center">
   <tr>
@@ -33,27 +61,12 @@ I like understanding things beyond the surface. When I encounter something I don
   </tr>
 </table>
 
-</div>
-
-## Selected projects
-
-### 🎵 [Melomaniac](https://github.com/Brimx/Melomaniac)
-
-A desktop application for transferring and rebuilding playlists across **YouTube Music, Apple Music, and Spotify**.
-
-Built with **Python and Flet**, combining APIs, matching, caching, resilience, architecture, and UI/UX.
-
-### 🩺 [Kairos](https://github.com/Brimx/Kairos)
-
-A desktop medical appointment management system built with **Java and JavaFX**.
-
-Features **layered architecture, MVC, SQLite, role-based workflows, scheduling, validation, and persistent data management**.
-
 ## Currently exploring
 
 **C#, software architecture, API integration, UI/UX, cross-platform development, and better development workflows.**
 
---- 
+<details>
+  <summary>GitHub statistics</summary>
 
 <p align="center">
   <img
@@ -66,3 +79,4 @@ Features **layered architecture, MVC, SQLite, role-based workflows, scheduling, 
   />
 </p>
 
+</details>
