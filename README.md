@@ -11,28 +11,11 @@ I like understanding things beyond the surface. When I encounter something I don
 
 ## Selected projects
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/featured-sala.svg">
-  <img src="./assets/profile/featured-washi.svg" alt="Featured project · Desktop · Python / Flet" width="100%">
-</picture>
+<a href="https://github.com/Brimx/Melomaniac"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/melomaniac-card-sala.svg"><img src="./assets/profile/melomaniac-card-washi.svg" alt="Melomaniac. Transfer and rebuild playlists across YouTube Music, Apple Music, and Spotify. Built with Python and Flet." width="100%"></picture></a>
 
-### [Melomaniac](https://github.com/Brimx/Melomaniac)
+[Melomaniac website](https://melomaniac-music.vercel.app)
 
-A desktop application for transferring and rebuilding playlists across **YouTube Music, Apple Music, and Spotify**.
-
-Built with **Python and Flet**, combining APIs, matching, caching, resilience, architecture, and UI/UX.
-
-[Repository](https://github.com/Brimx/Melomaniac) · [Website](https://melomaniac-music.vercel.app)
-
-[![Melomaniac playback screen with album art and synchronized lyrics](./assets/profile/melomaniac-playback.webp)](https://github.com/Brimx/Melomaniac)
-
-### [prgedisk](https://github.com/Brimx/prgedisk)
-
-Disk cleanup utility for **Windows and Linux**. I built it to find what was taking up space and clean up caches and leftover files. Written in **PowerShell and Bash**.
-
-### [SIGS](https://github.com/Brimx/SIGS)
-
-Supermarket management system built with **C# and Avalonia**, covering point of sale, shelf and warehouse inventory, and cash register operations.
+<a href="https://github.com/Brimx/prgedisk"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/prgedisk-card-sala.svg"><img src="./assets/profile/prgedisk-card-washi.svg" alt="prgedisk. Find what is taking up space and clean caches and leftover files on Windows and Linux. PowerShell and Bash." width="49%"></picture></a>&nbsp;<a href="https://github.com/Brimx/SIGS"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/sigs-card-sala.svg"><img src="./assets/profile/sigs-card-washi.svg" alt="SIGS. Supermarket management with point of sale, shelf and warehouse inventory, and cash register operations. C# and Avalonia." width="49%"></picture></a>
 
 ## Stack
 
