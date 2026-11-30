@@ -1,5 +1,5 @@
 {
- "key": "373834f2ffd7e12b183b818a00d2c9bd52de5a166a15bd321ea03faa2e369cb6",
+ "key": "0a2bac99f7adbe8f758034e0dea76e71fec5afb3316ecb8af7848c9ac55b8820",
  "assets": [
   "assets/hero.svg",
   "assets/about.svg",
@@ -23,13 +23,13 @@
   "assets/project-cae-mod.svg"
  ],
  "stars": 1,
- "contributions": 589,
+ "contributions": 592,
  "repos": 10,
  "followers": 0,
  "languages": [
   [
    "Python",
-   3005905
+   2997313
   ],
   [
    "C#",
@@ -133,11 +133,15 @@
   ],
   [
    {
-    "c": 4,
+    "c": 7,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -153,21 +157,21 @@
   {
    "name": "Melomaniac",
    "url": "https://github.com/Brimx/Melomaniac",
-   "text": "A transfer and manage program for playlists, with a variety of functions ( Apple Music, Youtube Music, Spotify )",
+   "text": "Transfer playlists between Spotify, Apple Music and YouTube Music. Organize, download and play them locally. Free and open source for Windows and Linux.",
    "fork": false,
    "stars": 1,
    "language": "Python",
    "topics": [
     "music",
     "transfer-music",
-    "manager",
-    "managing",
     "music-library",
-    "playlist",
     "playlist-management",
     "playlist-manager",
     "tools",
-    "python"
+    "python",
+    "flet",
+    "flet-app",
+    "apple-music"
    ]
   },
   {
@@ -211,21 +215,21 @@
   {
    "name": "Melomaniac",
    "url": "https://github.com/Brimx/Melomaniac",
-   "text": "A transfer and manage program for playlists, with a variety of functions ( Apple Music, Youtube Music, Spotify )",
+   "text": "Transfer playlists between Spotify, Apple Music and YouTube Music. Organize, download and play them locally. Free and open source for Windows and Linux.",
    "fork": false,
    "stars": 1,
    "language": "Python",
    "topics": [
     "music",
     "transfer-music",
-    "manager",
-    "managing",
     "music-library",
-    "playlist",
     "playlist-management",
     "playlist-manager",
     "tools",
-    "python"
+    "python",
+    "flet",
+    "flet-app",
+    "apple-music"
    ]
   },
   {
