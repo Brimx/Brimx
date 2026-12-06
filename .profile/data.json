@@ -1,5 +1,5 @@
 {
- "key": "e7e0136faa39c30573d3ef6e616e12dcd2c192b19a780a03c7d43a0af67dfc98",
+ "key": "da351d7e9684c637f91ee34409afe3891ff422b4d4efda10d241befa47068b10",
  "assets": [
   "assets/hero.svg",
   "assets/about.svg",
@@ -57,43 +57,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 0,
-    "day": 15,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 16,
-    "today": false
-   },
-   {
-    "c": 15,
-    "day": 17,
-    "today": false
-   },
-   {
-    "c": 26,
-    "day": 18,
-    "today": false
-   },
-   {
-    "c": 1,
-    "day": 19,
-    "today": false
-   },
-   {
-    "c": 23,
-    "day": 20,
-    "today": false
-   },
-   {
-    "c": 1,
-    "day": 21,
-    "today": false
-   }
-  ],
   [
    {
     "c": 1,
@@ -165,12 +128,25 @@
    {
     "c": 0,
     "day": 5,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
-  "current": 9,
+  "current": 0,
   "longest": 9
  },
  "pins": [
