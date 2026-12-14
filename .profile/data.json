@@ -1,5 +1,5 @@
 {
- "key": "9ab658a1699248a62c65150c2a7d9958abbab62576514ecabff8825cac899a60",
+ "key": "720d1afb97098b3e150c1c9edea9a4a4e66a9f80d98a37c0d39eb0f22cf3a371",
  "assets": [
   "assets/hero.svg",
   "assets/about.svg",
@@ -135,9 +135,13 @@
    {
     "c": 0,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -146,7 +150,7 @@
   ]
  ],
  "streak": {
-  "current": 7,
+  "current": 0,
   "longest": 9
  },
  "pins": [
