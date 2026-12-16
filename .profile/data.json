@@ -1,5 +1,5 @@
 {
- "key": "c8e67c15fb56d5adc5e28534a43f7fe51d06ae24199439ead848845a8a8f1811",
+ "key": "8ba41dda909f4c950e6e0a3538d2537caa1bfb83e5b16175a0ba017ad02b4182",
  "assets": [
   "assets/hero.svg",
   "assets/about.svg",
@@ -29,7 +29,7 @@
  "languages": [
   [
    "Python",
-   4122480
+   4129892
   ],
   [
    "C#",
