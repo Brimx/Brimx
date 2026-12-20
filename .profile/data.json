@@ -1,5 +1,5 @@
 {
- "key": "239d5e0a05fc07f473d4d82cbee784b18fca3db8fffcee2d0a37750a263705d0",
+ "key": "d04d1b04075fc2dda92222615ada28d12a1bb9aa9f12b490186bbe90656d7a6e",
  "assets": [
   "assets/hero.svg",
   "assets/about.svg",
@@ -23,13 +23,13 @@
   "assets/project-cae-mod.svg"
  ],
  "stars": 23,
- "contributions": 832,
- "repos": 10,
+ "contributions": 842,
+ "repos": 11,
  "followers": 0,
  "languages": [
   [
    "Python",
-   4289061
+   4629701
   ],
   [
    "C#",
@@ -48,52 +48,15 @@
    231604
   ],
   [
-   "PLpgSQL",
-   89775
+   "JavaScript",
+   116818
   ],
   [
-   "JavaScript",
-   71322
+   "PLpgSQL",
+   89775
   ]
  ],
  "days": [
-  [
-   {
-    "c": 8,
-    "day": 29,
-    "today": false
-   },
-   {
-    "c": 5,
-    "day": 30,
-    "today": false
-   },
-   {
-    "c": 5,
-    "day": 1,
-    "today": false
-   },
-   {
-    "c": 8,
-    "day": 2,
-    "today": false
-   },
-   {
-    "c": 27,
-    "day": 3,
-    "today": false
-   },
-   {
-    "c": 1,
-    "day": 4,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 5,
-    "today": false
-   }
-  ],
   [
    {
     "c": 5,
@@ -111,7 +74,7 @@
     "today": false
    },
    {
-    "c": 37,
+    "c": 39,
     "day": 9,
     "today": false
    },
@@ -163,14 +126,27 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 19,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 12
  },
  "pins": [
@@ -251,6 +227,15 @@
     "flet-app",
     "apple-music"
    ]
+  },
+  {
+   "name": "agents-config",
+   "url": "https://github.com/Brimx/agents-config",
+   "text": "Configuración versionada de agentes (skills, AGENTS.md, MCPs, OpenCode)",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
   },
   {
    "name": "expressive-profile",
