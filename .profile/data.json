@@ -1,5 +1,5 @@
 {
- "key": "05741e9330fc3d2f5e4fc572a58d2ebf4b849f5767456105b103037db81ff21e",
+ "key": "f147e4661429b11c2db7a68aff3f6c24796d68f50daf581e87ef2edb84efe26b",
  "assets": [
   "assets/hero.svg",
   "assets/about.svg",
@@ -23,13 +23,17 @@
   "assets/project-cae-mod.svg"
  ],
  "stars": 23,
- "contributions": 875,
- "repos": 11,
+ "contributions": 884,
+ "repos": 12,
  "followers": 0,
  "languages": [
   [
    "Python",
-   5524122
+   6254835
+  ],
+  [
+   "QML",
+   1010432
   ],
   [
    "C#",
@@ -40,16 +44,12 @@
    331207
   ],
   [
-   "QML",
-   307449
-  ],
-  [
    "HTML",
    231604
   ],
   [
    "JavaScript",
-   116818
+   164696
   ],
   [
    "PLpgSQL",
@@ -138,12 +138,12 @@
     "today": false
    },
    {
-    "c": 5,
+    "c": 13,
     "day": 21,
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 22,
     "today": true
    },
@@ -154,8 +154,8 @@
   ]
  ],
  "streak": {
-  "current": 16,
-  "longest": 16
+  "current": 17,
+  "longest": 17
  },
  "pins": [
   {
@@ -235,6 +235,15 @@
     "flet-app",
     "apple-music"
    ]
+  },
+  {
+   "name": "MNTG",
+   "url": "https://github.com/Brimx/MNTG",
+   "text": "Shell de escritorio en papel y tinta para Hyprland: QML/Quickshell + Python, sesión, terminal y galería 1920×1080",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
   },
   {
    "name": "agents-config",
