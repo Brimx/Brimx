@@ -1,5 +1,5 @@
 {
- "key": "9aada9dbb4d0205e4b1acf6d2747e4f701821383d3dcc65061828dbef7b287d9",
+ "key": "3c86c4c31f83fc4c2e928d1578f0797ab67351663eb3a8980dd8eb7e1258393b",
  "assets": [
   "assets/hero.svg",
   "assets/about.svg",
@@ -23,17 +23,17 @@
   "assets/project-cae-mod.svg"
  ],
  "stars": 24,
- "contributions": 884,
+ "contributions": 901,
  "repos": 12,
  "followers": 1,
  "languages": [
   [
    "Python",
-   6254835
+   6296559
   ],
   [
    "QML",
-   1010432
+   1070989
   ],
   [
    "C#",
@@ -49,7 +49,7 @@
   ],
   [
    "JavaScript",
-   164696
+   166933
   ],
   [
    "PLpgSQL",
@@ -148,7 +148,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 17,
     "day": 23,
     "today": true
    },
@@ -158,8 +158,8 @@
   ]
  ],
  "streak": {
-  "current": 17,
-  "longest": 17
+  "current": 18,
+  "longest": 18
  },
  "pins": [
   {
@@ -246,7 +246,7 @@
    "text": "Shell de escritorio en papel y tinta para Hyprland: QML/Quickshell + Python, sesión, terminal y galería 1920×1080",
    "fork": false,
    "stars": 0,
-   "language": "Python",
+   "language": "QML",
    "topics": []
   },
   {
