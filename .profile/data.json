@@ -1,5 +1,5 @@
 {
- "key": "d919dc99119115325d46945b5c2d61aff6d8d07637f8c4db33778cf67a163d1f",
+ "key": "b3dbf6c44f9f9263c9eb254f86bce3314764377999c21a25b29a6d6f6546df69",
  "assets": [
   "assets/hero.svg",
   "assets/about.svg",
@@ -22,7 +22,7 @@
   "assets/project-kairos.svg",
   "assets/project-cae-mod.svg"
  ],
- "stars": 26,
+ "stars": 27,
  "contributions": 924,
  "repos": 12,
  "followers": 1,
@@ -175,7 +175,7 @@
    "url": "https://github.com/Brimx/Melomaniac",
    "text": "Transfer playlists between Spotify, Apple Music and YouTube Music. Organize, download and play them locally. Free and open source for Windows and Linux.",
    "fork": false,
-   "stars": 26,
+   "stars": 27,
    "language": "Python",
    "topics": [
     "music",
@@ -233,7 +233,7 @@
    "url": "https://github.com/Brimx/Melomaniac",
    "text": "Transfer playlists between Spotify, Apple Music and YouTube Music. Organize, download and play them locally. Free and open source for Windows and Linux.",
    "fork": false,
-   "stars": 26,
+   "stars": 27,
    "language": "Python",
    "topics": [
     "music",
