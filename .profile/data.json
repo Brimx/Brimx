@@ -1,5 +1,5 @@
 {
- "key": "1bc145dee5332a08fca41e1787d6bf6feabb40e7d569acf0113f68cd5592e547",
+ "key": "4c6a4e736523998001894d73ad3f613bf5910c80a80582d3e3ae7aea924b8bc8",
  "assets": [
   "assets/hero.svg",
   "assets/about.svg",
@@ -23,17 +23,17 @@
   "assets/project-cae-mod.svg"
  ],
  "stars": 27,
- "contributions": 949,
+ "contributions": 970,
  "repos": 12,
  "followers": 1,
  "languages": [
   [
    "Python",
-   7082130
+   7547397
   ],
   [
    "QML",
-   1117886
+   1161503
   ],
   [
    "C#",
@@ -41,7 +41,7 @@
   ],
   [
    "Java",
-   331207
+   331338
   ],
   [
    "HTML",
@@ -52,8 +52,8 @@
    167080
   ],
   [
-   "PLpgSQL",
-   89775
+   "Rust",
+   138609
   ]
  ],
  "days": [
@@ -163,15 +163,15 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 21,
     "day": 26,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 20,
-  "longest": 20
+  "current": 21,
+  "longest": 21
  },
  "pins": [
   {
@@ -255,7 +255,7 @@
   {
    "name": "MNTG",
    "url": "https://github.com/Brimx/MNTG",
-   "text": "Shell de escritorio en papel y tinta para Hyprland: QML/Quickshell + Python, sesión, terminal y galería 1920×1080",
+   "text": "Paper-and-ink desktop shell for Hyprland: QML/Quickshell, a Rust daemon and a Python supervisor, with its own session, terminal and 1920×1080 gallery",
    "fork": false,
    "stars": 0,
    "language": "QML",
