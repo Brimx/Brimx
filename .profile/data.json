@@ -1,5 +1,5 @@
 {
- "key": "4c6a4e736523998001894d73ad3f613bf5910c80a80582d3e3ae7aea924b8bc8",
+ "key": "cf6272a50992e040fa8f3a8acf461ec14c7ece39fe36965757f08c312b568893",
  "assets": [
   "assets/hero.svg",
   "assets/about.svg",
@@ -22,18 +22,18 @@
   "assets/project-kairos.svg",
   "assets/project-cae-mod.svg"
  ],
- "stars": 27,
- "contributions": 970,
+ "stars": 28,
+ "contributions": 1015,
  "repos": 12,
  "followers": 1,
  "languages": [
   [
    "Python",
-   7547397
+   7579836
   ],
   [
    "QML",
-   1161503
+   1176589
   ],
   [
    "C#",
@@ -48,52 +48,15 @@
    231604
   ],
   [
-   "JavaScript",
-   167080
+   "Rust",
+   194855
   ],
   [
-   "Rust",
-   138609
+   "JavaScript",
+   167080
   ]
  ],
  "days": [
-  [
-   {
-    "c": 5,
-    "day": 6,
-    "today": false
-   },
-   {
-    "c": 35,
-    "day": 7,
-    "today": false
-   },
-   {
-    "c": 35,
-    "day": 8,
-    "today": false
-   },
-   {
-    "c": 39,
-    "day": 9,
-    "today": false
-   },
-   {
-    "c": 2,
-    "day": 10,
-    "today": false
-   },
-   {
-    "c": 9,
-    "day": 11,
-    "today": false
-   },
-   {
-    "c": 11,
-    "day": 12,
-    "today": false
-   }
-  ],
   [
    {
     "c": 22,
@@ -138,7 +101,7 @@
     "today": false
    },
    {
-    "c": 13,
+    "c": 19,
     "day": 21,
     "today": false
    },
@@ -148,7 +111,7 @@
     "today": false
    },
    {
-    "c": 19,
+    "c": 30,
     "day": 23,
     "today": false
    },
@@ -158,15 +121,28 @@
     "today": false
    },
    {
-    "c": 38,
+    "c": 46,
     "day": 25,
     "today": false
    },
    {
-    "c": 21,
+    "c": 41,
     "day": 26,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 27,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
@@ -179,7 +155,7 @@
    "url": "https://github.com/Brimx/Melomaniac",
    "text": "Transfer playlists between Spotify, Apple Music and YouTube Music. Organize, download and play them locally. Free and open source for Windows and Linux.",
    "fork": false,
-   "stars": 27,
+   "stars": 28,
    "language": "Python",
    "topics": [
     "music",
@@ -237,7 +213,7 @@
    "url": "https://github.com/Brimx/Melomaniac",
    "text": "Transfer playlists between Spotify, Apple Music and YouTube Music. Organize, download and play them locally. Free and open source for Windows and Linux.",
    "fork": false,
-   "stars": 27,
+   "stars": 28,
    "language": "Python",
    "topics": [
     "music",
