@@ -1,5 +1,5 @@
 {
- "key": "1b603bc6e7e77aab435ba4b7945138417c72b99be10a0db57a7f93d2d13876db",
+ "key": "a2d08de8a3b20242df491797732cc1cc4a38d41472f41a54162a734fa875bf38",
  "assets": [
   "assets/hero.svg",
   "assets/about.svg",
@@ -22,14 +22,14 @@
   "assets/project-kairos.svg",
   "assets/project-cae-mod.svg"
  ],
- "stars": 28,
- "contributions": 1038,
+ "stars": 29,
+ "contributions": 1041,
  "repos": 12,
  "followers": 1,
  "languages": [
   [
    "Python",
-   7853773
+   7880680
   ],
   [
    "QML",
@@ -133,7 +133,7 @@
   ],
   [
    {
-    "c": 3,
+    "c": 6,
     "day": 27,
     "today": false
    },
@@ -159,7 +159,7 @@
    "url": "https://github.com/Brimx/Melomaniac",
    "text": "Transfer playlists between Spotify, Apple Music and YouTube Music. Organize, download and play them locally. Free and open source for Windows and Linux.",
    "fork": false,
-   "stars": 28,
+   "stars": 29,
    "language": "Python",
    "topics": [
     "music",
@@ -173,15 +173,6 @@
     "flet-app",
     "apple-music"
    ]
-  },
-  {
-   "name": "Kairos",
-   "url": "https://github.com/Brimx/Kairos",
-   "text": "Sistema de gestion de citas medicas con JavaFX, y SQLite",
-   "fork": false,
-   "stars": 0,
-   "language": "Java",
-   "topics": []
   },
   {
    "name": "prgedisk",
@@ -209,6 +200,15 @@
    "stars": 0,
    "language": "C#",
    "topics": []
+  },
+  {
+   "name": "MNTG",
+   "url": "https://github.com/Brimx/MNTG",
+   "text": "Paper-and-ink desktop shell for Hyprland: QML/Quickshell, a Rust daemon and a Python supervisor, with its own session, terminal and 1920×1080 gallery",
+   "fork": false,
+   "stars": 0,
+   "language": "QML",
+   "topics": []
   }
  ],
  "all": [
@@ -217,7 +217,7 @@
    "url": "https://github.com/Brimx/Melomaniac",
    "text": "Transfer playlists between Spotify, Apple Music and YouTube Music. Organize, download and play them locally. Free and open source for Windows and Linux.",
    "fork": false,
-   "stars": 28,
+   "stars": 29,
    "language": "Python",
    "topics": [
     "music",
