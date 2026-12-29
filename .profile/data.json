@@ -1,5 +1,5 @@
 {
- "key": "f400b6e28d89aed347b983bc7de1313a9458f7435969f9cf8c1be3d61d06e933",
+ "key": "21fedba9cab19dc2e408310059782dc0ef6d8de68906960368b5d35d8ca7b90c",
  "assets": [
   "assets/hero.svg",
   "assets/about.svg",
@@ -29,7 +29,7 @@
  "languages": [
   [
    "Python",
-   7881928
+   8003358
   ],
   [
    "QML",
