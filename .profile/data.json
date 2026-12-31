@@ -1,5 +1,5 @@
 {
- "key": "1fe18ea69252d1085ad718ab7a90a64b0dec7b95655cb98b5e0afd3c84628936",
+ "key": "ddf92d29c645a13a5671cb621f784dead12cf91f804ac385224ab286fdf46f1c",
  "assets": [
   "assets/hero.svg",
   "assets/about.svg",
@@ -150,9 +150,13 @@
    {
     "c": 4,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 31,
     "today": true
    },
-   null,
    null,
    null
   ]
